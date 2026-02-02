@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - موقعنا</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="شعار الموقع" width="150" height="50">
+                </a>
+                
+                <button class="menu-toggle" aria-label="فتح القائمة">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+                
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="about.html" class="nav-link">من نحن</a></li>
+                    <li><a href="services.html" class="nav-link">الخدمات</a></li>
+                    <li><a href="contact.html" class="nav-link active">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-content">
+        <section class="page-header">
+            <div class="container">
+                <h1>اتصل بنا</h1>
+                <p>نحن هنا للإجابة على استفساراتك</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>معلومات الاتصال</h2>
+                        
+                        <div class="contact-item">
+                            <h3>العنوان</h3>
+                            <p>شارع المدينة المنورة، الرياض، المملكة العربية السعودية</p>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <h3>البريد الإلكتروني</h3>
+                            <p>info@example.com</p>
+                            <p>support@example.com</p>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <h3>الهواتف</h3>
+                            <p>+966 11 123 4567</p>
+                            <p>+966 50 123 4567</p>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <h3>ساعات العمل</h3>
+                            <p>الأحد - الخميس: 8 صباحاً - 5 مساءً</p>
+                            <p>الجمعة - السبت: مغلق</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <h2>أرسل رسالة</h2>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">الاسم الكامل *</label>
+                                <input type="text" id="name" name="name" required>
+                                <div class="error-message" id="nameError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">البريد الإلكتروني *</label>
+                                <input type="email" id="email" name="email" required>
+                                <div class="error-message" id="emailError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">رقم الهاتف</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">الموضوع *</label>
+                                <input type="text" id="subject" name="subject" required>
+                                <div class="error-message" id="subjectError"></div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">الرسالة *</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                                <div class="error-message" id="messageError"></div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block">إرسال الرسالة</button>
+                            <div class="form-message" id="formMessage"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 جميع الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
